@@ -53,7 +53,6 @@
 
 
 
-
 # AI-Powered Pexels Video Downloader 🎬
 
 Automatically extract visual scenes from text (lyrics, stories, scripts) using Google Gemini AI, then download matching stock videos from Pexels.
